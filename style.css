@@ -1,0 +1,1811 @@
+.wrapper{
+    width: 100%;
+    min-height: 130vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+    width: 500px;
+    border-radius: 10px;
+    height: 1070px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 86%;
+    top: 14px;
+    border-radius: 10px;
+    right: 7%;
+}
+#simple{
+    top: 20%;
+    font-size: 20px;
+    left: 33px;
+    position: absolute;
+}
+#an{
+    top: 25%;
+    font-size: 10px;
+    left: 33px;
+    right: 15px;
+    position: absolute;
+}
+
+.inner{
+    padding: 7px;
+    width: 84%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 29%;
+    left: 5%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 5px;
+    left: 10px;
+    font-size: 14px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 11px;
+}
+.in{
+    top: 39%;
+    left: 35px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 42%;
+    left: 12px;
+    position: absolute;
+    font-size: 12px;
+}
+
+hr{
+    position: absolute;
+    width: 430px;
+    left: 10%;
+    
+}
+.Instructions{
+    left: 30px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 50%;
+    font-size: 13px;
+
+}
+
+#tions{
+    left: 5px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+    top: 0%;
+    font-size: 16px;
+
+
+}
+
+.hhh{
+    position: absolute;
+    width: 435px;
+    left: 0%;
+    
+}
+#nutrition{
+   font-size: 16px;
+   color: rgb(123, 4, 4);
+
+}
+#eggbeat{
+    font-size: 13px;
+}
+#h2{
+    position: absolute;
+     width: 435px;
+    left: 0%;
+}
+#cal1{
+    position: absolute;
+    left: 42%;
+     color: rgb(123, 4, 4);
+
+}
+#gg{ 
+     position: absolute;
+    left: 42%;
+     color: rgb(123, 4, 4);
+
+}
+#h3{
+    position: absolute;
+    width: 435px;
+    left: 0%;
+}
+#cal2{
+     position: absolute;
+    left: 42%;
+     color: rgb(123, 4, 4);
+
+}
+#h4{
+     position: absolute;
+    width: 435px;
+    left: 0%;
+}
+#gg2{
+      position: absolute;
+    left: 42%;
+     color: rgb(123, 4, 4);
+}
+@media(max-width:320px){
+    .wrapper{
+    width: 150%;
+    min-height: 140vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+     width: 150%;
+    border-radius: 10px;
+     min-height: 140vh;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 100%;
+    top: -9px;
+    border-radius: 10px;
+    right: 0;
+}
+#all{
+    position: absolute;
+    left: 20px;
+    width: 96%;
+    height: 110%;
+    right: 20px;
+    top: 24%;
+    background-color: hwb(0 100% 0%);
+    bottom: 0;
+
+   
+
+
+
+}
+#simple{
+    top: -3%;
+    font-size: 2em;
+    left: 65px;
+    position: absolute;
+}
+#an{
+    top: 6%;
+    font-size: 10px;
+    left: 69px;
+    right: 97px;
+    position: absolute;
+}
+
+.inner{
+    padding: 7px;
+    width: 84%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 5px;
+    left: 7px;
+    font-size: 14px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 12px;
+}
+.in{
+    top: 21%;
+    left: 70px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 24%;
+    left: 75px;
+    position: absolute;
+    font-size: 12px;
+}
+
+hr{
+    position: absolute;
+    width: 270px;
+    left: 0px;
+    
+}
+.Instructions{
+    left: 60px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 35%;
+    font-size: 13px;
+
+}
+
+#tions{
+    left: 5px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+    top: -3%;
+    font-size: 16px;
+
+
+}
+
+.hhh{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+    
+}
+#nutrition{
+    position: absolute;
+
+    left: 7%;
+   font-size: 16px;
+   color: rgb(123, 4, 4);
+
+
+}
+#eggbeat{
+    font-size: 14px;
+}
+#h2{
+    position: absolute;
+     width: 293px;
+    left: 2%;
+}
+#cal1{
+    position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#gg{ 
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h3{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+}
+#cal2{
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h4{
+     position: absolute;
+     width: 293px;
+    left: 1%;
+}
+#gg2{
+      position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+}
+}
+
+@media(min-width:321px) and (max-width:325px){
+       .wrapper{
+    width: 120%;
+    min-height: 140vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+     width: 120%;
+    border-radius: 10px;
+     min-height: 140vh;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 100%;
+    top: -9px;
+    border-radius: 10px;
+    right: 0;
+}
+#all{
+    position: absolute;
+    left: 20px;
+    width: 94%;
+    height: 110%;
+    right: 20px;
+    top: 24%;
+    background-color: hwb(0 100% 0%);
+    bottom: 0;
+
+   
+
+
+
+}
+#simple{
+    top: -7%;
+    font-size: 2em;
+    left: 30px;
+    position: absolute;
+}
+#an{
+    top: 2%;
+    font-size: 13px;
+    left: 29px;
+    right: 97px;
+    position: absolute;
+}
+
+.inner{
+    padding: 7px;
+    width: 84%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 10%;
+    left: 0%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 5px;
+    left: 7px;
+    font-size: 14px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 12px;
+}
+.in{
+    top: 21%;
+    left: 30px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 24%;
+    left: 35px;
+    position: absolute;
+    font-size: 13px;
+}
+
+hr{
+    position: absolute;
+    width: 270px;
+    left: 0px;
+    
+}
+.Instructions{
+    left: 20px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 35%;
+    font-size: 13px;
+
+}
+
+}
+@media(min-width:345px) and (max-width:357px){
+       .wrapper{
+    width: 120%;
+    min-height: 140vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+     width: 120%;
+    border-radius: 10px;
+     min-height: 140vh;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 100%;
+    top: -9px;
+    border-radius: 10px;
+    right: 0;
+}
+#all{
+    position: absolute;
+    left: 20px;
+    width: 94%;
+    height: 110%;
+    right: 20px;
+    top: 24%;
+    background-color: hwb(0 100% 0%);
+    bottom: 0;
+
+   
+
+
+
+}
+#simple{
+    top: -6%;
+    font-size: 2em;
+    left: 30px;
+    position: absolute;
+}
+#an{
+    top: 2%;
+    font-size: 13px;
+    left: 29px;
+    right: 97px;
+    position: absolute;
+}
+
+.inner{
+    padding: 7px;
+    width: 84%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 10%;
+    left: 0%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 5px;
+    left: 7px;
+    font-size: 14px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 12px;
+}
+.in{
+    top: 21%;
+    left: 30px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 24%;
+    left: 35px;
+    position: absolute;
+    font-size: 13px;
+}
+
+hr{
+    position: absolute;
+    width: 270px;
+    left: 0px;
+    
+}
+.Instructions{
+    left: 20px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 35%;
+    font-size: 13px;
+
+}
+
+#tions{
+    left: 5px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+    top: -3%;
+    font-size: 16px;
+
+
+}
+
+.hhh{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+    
+}
+#nutrition{
+    position: absolute;
+
+    left: 7%;
+   font-size: 16px;
+   color: rgb(123, 4, 4);
+
+
+}
+#eggbeat{
+    font-size: 14px;
+}
+#h2{
+    position: absolute;
+     width: 293px;
+    left: 2%;
+}
+#cal1{
+    position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#gg{ 
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h3{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+}
+#cal2{
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h4{
+     position: absolute;
+     width: 293px;
+    left: 1%;
+}
+#gg2{
+      position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+}
+
+
+}
+@media(min-width:357px) and (max-width:435px){
+       .wrapper{
+    width: 120%;
+    min-height: 140vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+     width: 120%;
+    border-radius: 10px;
+     min-height: 140vh;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 100%;
+    top: -9px;
+    border-radius: 10px;
+    right: 0;
+}
+#all{
+    position: absolute;
+    left: 20px;
+    width: 94%;
+    height: 110%;
+    right: 20px;
+    top: 24%;
+    background-color: hwb(0 100% 0%);
+    bottom: 0;
+
+   
+
+
+
+}
+#simple{
+    top: -3%;
+    font-size: 2em;
+    left: 30px;
+    position: absolute;
+}
+#an{
+    top: 6%;
+    font-size: 13px;
+    left: 29px;
+    right: 97px;
+    position: absolute;
+}
+
+.inner{
+    padding: 7px;
+    width: 84%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 15%;
+    left: 0%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 5px;
+    left: 7px;
+    font-size: 14px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 12px;
+}
+.in{
+    top: 25%;
+    left: 30px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 29%;
+    left: 35px;
+    position: absolute;
+    font-size: 13px;
+}
+
+hr{
+    position: absolute;
+    width: 270px;
+    left: 0px;
+    
+}
+.Instructions{
+    left: 20px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 42%;
+    font-size: 13px;
+
+}
+
+#tions{
+    left: 5px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+    top: -2%;
+    font-size: 16px;
+
+
+}
+
+.hhh{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+    
+}
+#nutrition{
+    position: absolute;
+
+    left: 7%;
+   font-size: 16px;
+   color: rgb(123, 4, 4);
+
+
+}
+#eggbeat{
+    font-size: 14px;
+}
+#h2{
+    position: absolute;
+     width: 293px;
+    left: 2%;
+}
+#cal1{
+    position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#gg{ 
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h3{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+}
+#cal2{
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h4{
+     position: absolute;
+     width: 293px;
+    left: 1%;
+}
+#gg2{
+      position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+}
+
+
+}
+@media(min-width:435px) and (max-width:519px){
+       .wrapper{
+    width: 120%;
+    min-height: 140vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+     width: 120%;
+    border-radius: 10px;
+     min-height: 140vh;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 100%;
+    top: -9px;
+    border-radius: 10px;
+    right: 0;
+}
+#all{
+    position: absolute;
+    left: 20px;
+    width: 94%;
+    height: 97%;
+    right: 20px;
+    top: 28%;
+    background-color: hwb(0 100% 0%);
+    bottom: 0;
+
+   
+
+
+
+}
+#simple{
+    top: -3%;
+    font-size: 2em;
+    left: 30px;
+    position: absolute;
+}
+#an{
+    top: 9%;
+    font-size: 13px;
+    left: 29px;
+    right: 97px;
+    position: absolute;
+}
+
+.inner{
+    padding: 7px;
+    width: 84%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 18%;
+    left: 0%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 7px;
+    left: 7px;
+    font-size: 14px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 12px;
+}
+.in{
+    top: 29%;
+    left: 30px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 32%;
+    left: 35px;
+    position: absolute;
+    font-size: 13px;
+}
+
+hr{
+    position: absolute;
+    width: 270px;
+    left: 0px;
+    
+}
+.Instructions{
+    left: 20px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 42%;
+    font-size: 13px;
+
+}
+
+#tions{
+    left: 5px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+    top: -2%;
+    font-size: 16px;
+
+
+}
+
+.hhh{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+    
+}
+#nutrition{
+    position: absolute;
+
+    left: 7%;
+   font-size: 16px;
+   color: rgb(123, 4, 4);
+
+
+}
+#eggbeat{
+    font-size: 14px;
+}
+#h2{
+    position: absolute;
+     width: 293px;
+    left: 2%;
+}
+#cal1{
+    position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#gg{ 
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h3{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+}
+#cal2{
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h4{
+     position: absolute;
+     width: 293px;
+    left: 1%;
+}
+#gg2{
+      position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+}
+
+
+}
+@media(min-width:519px) and (max-width:579px){
+       .wrapper{
+    width: 100%;
+    min-height: 140vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+     width: 100%;
+    border-radius: 10px;
+     min-height: 140vh;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 100%;
+    top: -9px;
+    border-radius: 10px;
+    right: 0;
+}
+#all{
+    position: absolute;
+    left: 20px;
+    width: 89%;
+    height: 97%;
+    right: 20px;
+    top: 28%;
+    background-color: hwb(0 100% 0%);
+    bottom: 0;
+
+   
+
+
+
+}
+#simple{
+    top: -3%;
+    font-size: 2em;
+    left: 30px;
+    position: absolute;
+}
+#an{
+    top: 9%;
+    font-size: 13px;
+    left: 29px;
+    right: 97px;
+    position: absolute;
+}
+
+.inner{
+    padding: 7px;
+    width: 74%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 18%;
+    left: 0%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 7px;
+    left: 7px;
+    font-size: 14px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 12px;
+}
+.in{
+    top: 29%;
+    left: 30px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 32%;
+    left: 35px;
+    position: absolute;
+    font-size: 13px;
+}
+
+hr{
+    position: absolute;
+    width: 270px;
+    left: 0px;
+    
+}
+.Instructions{
+    left: 20px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 42%;
+    font-size: 13px;
+
+}
+
+#tions{
+    left: 5px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+    top: -2%;
+    font-size: 16px;
+
+
+}
+
+.hhh{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+    
+}
+#nutrition{
+    position: absolute;
+
+    left: 7%;
+   font-size: 16px;
+   color: rgb(123, 4, 4);
+
+
+}
+#eggbeat{
+    font-size: 14px;
+}
+#h2{
+    position: absolute;
+     width: 293px;
+    left: 2%;
+}
+#cal1{
+    position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#gg{ 
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h3{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+}
+#cal2{
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h4{
+     position: absolute;
+     width: 293px;
+    left: 1%;
+}
+#gg2{
+      position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+}
+
+
+}
+@media(min-width:579px) and (max-width:725px){
+       .wrapper{
+    width: 100%;
+    min-height: 140vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+     width: 100%;
+    border-radius: 10px;
+     min-height: 140vh;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 100%;
+    top: -9px;
+    border-radius: 10px;
+    right: 0;
+}
+#all{
+    position: absolute;
+    left: 20px;
+    width: 89%;
+    height: 97%;
+    right: 20px;
+    top: 36%;
+    background-color: hwb(0 100% 0%);
+    bottom: 0;
+
+   
+
+
+
+}
+#simple{
+    top: -3%;
+    font-size: 2em;
+    left: 30px;
+    position: absolute;
+}
+#an{
+    top: 8%;
+    font-size: 13px;
+    left: 29px;
+    right: 97px;
+    position: absolute;
+}
+
+.inner{
+    padding: 15px;
+    width: 74%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 15%;
+    left: 0%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 7px;
+    left: 8px;
+    font-size: 15px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 12px;
+}
+.in{
+    top: 29%;
+    left: 30px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 32%;
+    left: 35px;
+    position: absolute;
+    font-size: 13px;
+}
+
+hr{
+    position: absolute;
+    width: 270px;
+    left: 0px;
+    
+}
+.Instructions{
+    left: 20px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 42%;
+    font-size: 13px;
+
+}
+
+#tions{
+    left: 5px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+    top: -2%;
+    font-size: 16px;
+
+
+}
+
+.hhh{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+    
+}
+#nutrition{
+    position: absolute;
+
+    left: 7%;
+   font-size: 16px;
+   color: rgb(123, 4, 4);
+
+
+}
+#eggbeat{
+    font-size: 14px;
+}
+#h2{
+    position: absolute;
+     width: 293px;
+    left: 2%;
+}
+#cal1{
+    position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#gg{ 
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h3{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+}
+#cal2{
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h4{
+     position: absolute;
+     width: 293px;
+    left: 1%;
+}
+#gg2{
+      position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+}
+
+
+}
+@media(min-width:725px) and (max-width:810px){
+       .wrapper{
+    width: 100%;
+    min-height: 140vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+     width: 100%;
+    border-radius: 10px;
+     min-height: 140vh;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 100%;
+    top: -9px;
+    border-radius: 10px;
+    right: 0;
+}
+#all{
+    position: absolute;
+    left: 20px;
+    width: 89%;
+    height: 97%;
+    right: 20px;
+    top: 40%;
+    background-color: hwb(0 100% 0%);
+    bottom: 0;
+
+   
+
+
+
+}
+#simple{
+    top: -3%;
+    font-size: 2em;
+    left: 30px;
+    position: absolute;
+}
+#an{
+    top: 8%;
+    font-size: 13px;
+    left: 29px;
+    right: 97px;
+    position: absolute;
+}
+
+.inner{
+    padding: 15px;
+    width: 74%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 15%;
+    left: 0%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 7px;
+    left: 8px;
+    font-size: 15px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 12px;
+}
+.in{
+    top: 29%;
+    left: 30px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 32%;
+    left: 35px;
+    position: absolute;
+    font-size: 13px;
+}
+
+hr{
+    position: absolute;
+    width: 270px;
+    left: 0px;
+    
+}
+.Instructions{
+    left: 20px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 42%;
+    font-size: 13px;
+
+}
+
+#tions{
+    left: 5px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+    top: -2%;
+    font-size: 16px;
+
+
+}
+
+.hhh{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+    
+}
+#nutrition{
+    position: absolute;
+
+    left: 7%;
+   font-size: 16px;
+   color: rgb(123, 4, 4);
+
+
+}
+#eggbeat{
+    font-size: 14px;
+}
+#h2{
+    position: absolute;
+     width: 293px;
+    left: 2%;
+}
+#cal1{
+    position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#gg{ 
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h3{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+}
+#cal2{
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h4{
+     position: absolute;
+     width: 293px;
+    left: 1%;
+}
+#gg2{
+      position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+}
+
+
+}
+@media(min-width:810px) and (max-width:920px){
+       .wrapper{
+    width: 100%;
+    min-height: 140vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+     width: 100%;
+    border-radius: 10px;
+     min-height: 140vh;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 100%;
+    top: -9px;
+    border-radius: 10px;
+    right: 0;
+}
+#all{
+    position: absolute;
+    left: 20px;
+    width: 89%;
+    height: 97%;
+    right: 20px;
+    top: 45%;
+    background-color: hwb(0 100% 0%);
+    bottom: 0;
+
+   
+
+
+
+}
+#simple{
+    top: -3%;
+    font-size: 2em;
+    left: 30px;
+    position: absolute;
+}
+#an{
+    top: 8%;
+    font-size: 13px;
+    left: 29px;
+    right: 97px;
+    position: absolute;
+}
+
+.inner{
+    padding: 15px;
+    width: 74%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 15%;
+    left: 0%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 7px;
+    left: 8px;
+    font-size: 15px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 12px;
+}
+.in{
+    top: 29%;
+    left: 30px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 32%;
+    left: 35px;
+    position: absolute;
+    font-size: 13px;
+}
+
+hr{
+    position: absolute;
+    width: 270px;
+    left: 0px;
+    
+}
+.Instructions{
+    left: 20px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 42%;
+    font-size: 13px;
+
+}
+
+#tions{
+    left: 5px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+    top: -2%;
+    font-size: 16px;
+
+
+}
+
+.hhh{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+    
+}
+#nutrition{
+    position: absolute;
+
+    left: 7%;
+   font-size: 16px;
+   color: rgb(123, 4, 4);
+
+
+}
+#eggbeat{
+    font-size: 14px;
+}
+#h2{
+    position: absolute;
+     width: 293px;
+    left: 2%;
+}
+#cal1{
+    position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#gg{ 
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h3{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+}
+#cal2{
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h4{
+     position: absolute;
+     width: 293px;
+    left: 1%;
+}
+#gg2{
+      position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+}
+
+
+}
+@media(min-width:920px) and (max-width:1020px){
+       .wrapper{
+    width: 100%;
+    min-height: 140vh;
+    background-color: hsl(33, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    position: absolute;
+    background-color: white;
+     width: 100%;
+    border-radius: 10px;
+     min-height: 140vh;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, alpha0.1);
+    
+}
+.parent img{
+    position: absolute;
+    width: 100%;
+    top: -9px;
+    border-radius: 10px;
+    right: 0;
+}
+#all{
+    position: absolute;
+    left: 20px;
+    width: 89%;
+    height: 97%;
+    right: 20px;
+    top: 45%;
+    background-color: hwb(0 100% 0%);
+    bottom: 0;
+
+   
+
+
+
+}
+#simple{
+    top: -3%;
+    font-size: 2em;
+    left: 30px;
+    position: absolute;
+}
+#an{
+    top: 8%;
+    font-size: 13px;
+    left: 29px;
+    right: 97px;
+    position: absolute;
+}
+
+.inner{
+    padding: 15px;
+    width: 74%;
+     background-color: rgba(252, 183, 183, 0.1);
+    position: absolute;
+    top: 15%;
+    left: 0%;
+    border-radius: 5px;
+}
+.inner p{
+    top: 7px;
+    left: 8px;
+    font-size: 15px;
+    position: absolute;
+    color: rgb(121, 5, 5);
+
+}
+.inner ul{
+    font-size: 12px;
+}
+.in{
+    top: 29%;
+    left: 30px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+}
+.egg{
+    top: 32%;
+    left: 35px;
+    position: absolute;
+    font-size: 13px;
+}
+
+hr{
+    position: absolute;
+    width: 270px;
+    left: 0px;
+    
+}
+.Instructions{
+    left: 20px;
+    position: absolute;
+    right: 25px;
+    color: rgb(0, 0, 0);
+    top: 42%;
+    font-size: 13px;
+
+}
+
+#tions{
+    left: 5px;
+    position: absolute;
+    color: rgb(123, 4, 4);
+    top: -2%;
+    font-size: 16px;
+
+
+}
+
+.hhh{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+    
+}
+#nutrition{
+    position: absolute;
+
+    left: 7%;
+   font-size: 16px;
+   color: rgb(123, 4, 4);
+
+
+}
+#eggbeat{
+    font-size: 14px;
+}
+#h2{
+    position: absolute;
+     width: 293px;
+    left: 2%;
+}
+#cal1{
+    position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#gg{ 
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h3{
+    position: absolute;
+    width: 293px;
+    left: 2%;
+}
+#cal2{
+     position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+
+}
+#h4{
+     position: absolute;
+     width: 293px;
+    left: 1%;
+}
+#gg2{
+      position: absolute;
+    left: 45%;
+     color: rgb(123, 4, 4);
+}
+
+
+}
